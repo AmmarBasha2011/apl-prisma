@@ -1,0 +1,20 @@
+{
+  "name": "prisma",
+  "package": "prisma",
+  "version": "1.0.0",
+  "title": "مكتبة prisma — مكتبة prisma للغة APL للغة APL",
+  "description": "مكتبة prisma للغة APL. كلمات عربية للغة APL تلف حزمة prisma.",
+  "entry": "prisma_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prisma"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prisma"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prisma"
+}
