@@ -3,7 +3,7 @@
  "package": "prisma",
  "version": "1.0.0",
  "title": "مكتبة prisma للغة APL",
- "description": "مكتبة prisma للغة APL. كلمات عربية للغة APL تلف حزمة prisma.",
+ "description": "عميل قواعد بيانات مولّد وآمن الأنواع بأسماء عربية: الاستعلامات والترحيل.",
  "entry": "prisma_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
